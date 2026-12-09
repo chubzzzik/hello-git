@@ -1,8 +1,4 @@
 *.exe
 *.png
+*.md
 shablon-kursovika.doc
-shablon.txt
-package.json
-package-lock.json
-create_report.js
-build_driver.py
